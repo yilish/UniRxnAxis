@@ -1,0 +1,61 @@
+{
+  "metrics": [
+    {
+      "direction": "forward",
+      "variant": "full",
+      "accuracy": 0.8831635710005992,
+      "num_samples": 5007,
+      "drop_vs_full": 0.0
+    },
+    {
+      "direction": "forward",
+      "variant": "parallel_only",
+      "accuracy": 0.8815658078689834,
+      "num_samples": 5007,
+      "drop_vs_full": 0.0015977631316157481
+    },
+    {
+      "direction": "forward",
+      "variant": "residual_only",
+      "accuracy": 0.8801677651288197,
+      "num_samples": 5007,
+      "drop_vs_full": 0.0029958058717795
+    },
+    {
+      "direction": "forward",
+      "variant": "no_update",
+      "accuracy": 0.8693828639904134,
+      "num_samples": 5007,
+      "drop_vs_full": 0.013780707010185744
+    },
+    {
+      "direction": "retro",
+      "variant": "full",
+      "accuracy": 0.6440982624325944,
+      "num_samples": 5007,
+      "drop_vs_full": 0.0
+    },
+    {
+      "direction": "retro",
+      "variant": "parallel_only",
+      "accuracy": 0.09966047533453165,
+      "num_samples": 5007,
+      "drop_vs_full": 0.5444377870980628
+    },
+    {
+      "direction": "retro",
+      "variant": "residual_only",
+      "accuracy": 0.6303175554224086,
+      "num_samples": 5007,
+      "drop_vs_full": 0.013780707010185744
+    },
+    {
+      "direction": "retro",
+      "variant": "no_update",
+      "accuracy": 0.04054323946474935,
+      "num_samples": 5007,
+      "drop_vs_full": 0.603555022967845
+    }
+  ],
+  "s0_source": "raw_anchor"
+}

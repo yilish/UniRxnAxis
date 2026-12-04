@@ -1,0 +1,13 @@
+latent_failure_mode,count,fraction_wrong
+anchor_mislocalization,784,0.4399551066217733
+program_atypicality,369,0.20707070707070707
+program_undercommitment,776,0.43546576879910215
+wrong_program_commitment,242,0.13580246913580246
+residual_mislocalization,396,0.2222222222222222
+residual_misdirection,121,0.06790123456790123
+residual_insufficiency,625,0.3507295173961841
+residual_overdrive,177,0.09932659932659933
+latent_nonresponsive,292,0.1638608305274972
+decoder_realization_failure,545,0.3058361391694725
+residual_template_like_failure,369,0.20707070707070707
+latent_high_risk_untyped,61,0.03423120089786756

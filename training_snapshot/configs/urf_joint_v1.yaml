@@ -1,0 +1,147 @@
+train:
+  batch_size: 256
+  num_epochs: 2000
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-4
+  seed: 42
+  device: cuda
+
+  # AMP / numeric
+  amp_enabled: true
+  amp_dtype: bf16          # bf16 | fp16
+  allow_tf32: true
+  cudnn_benchmark: true
+  grad_clip_norm: 1.0
+  cuda_prefetch: true
+  # Numerical stability (set to true for speed if your stack is stable)
+  enable_flash_sdp: false
+  enable_mem_efficient_sdp: false
+  lr_scheduler:
+    type: cosine            # none | cosine | step | multistep
+    warmup_epochs: 5
+    warmup_start_factor: 0.2
+    min_lr: 3.0e-5          # used by cosine
+    step_size: 50           # used by step
+    gamma: 0.5              # used by step/multistep
+    milestones: [120, 220]  # used by multistep
+
+  # Optional graph compile (try true if kernels are stable in your env)
+  torch_compile:
+    enabled: false
+    mode: max-autotune
+    fullgraph: false
+    dynamic: true
+
+  # DDP communication tuning
+  ddp_find_unused_parameters: false
+  ddp_gradient_as_bucket_view: true
+  ddp_bucket_cap_mb: 64
+
+  # Joint-direction mixing
+  forward_ratio: 0.5
+  retro_ratio: 0.5
+  lambda_forward: 1.0
+  lambda_retro: 1.0
+  lambda_cycle: 0.0
+
+  # Logging / checkpointing
+  log_interval: 10
+  wandb_log_interval: 10
+  save_checkpoint: true
+  save_dir: checkpoints
+  save_last_ckpt: true
+  ckpt_interval: 10
+
+  # Optional init checkpoint (legacy/new both supported)
+  init_ckpt_path: ""
+  init_ckpt_strict: false
+
+model:
+  latent_dim: 256
+  time_embed_dim: 64
+  ntoken: 128
+
+  flow_weight: 0.1
+  backbone_dropout: 0.1
+  flow_train_dummy_slots: 20
+
+  pretrain_bond_tgt_mask_mode: target_valid
+  pretrain_bond_cc_weight: 1.0
+  pretrain_bond_cd_weight: 1.0
+  pretrain_bond_dd_weight: 1.0
+  pretrain_bond_dd_positive_weight: 1.0
+  dummy_element_zero_weight: 1.0
+
+  decoder_use_direction: true
+  decoder_direction_scale: 0.1
+
+  bond_decoder_depth: 3
+  bond_decoder_ff_mult: 2
+
+  urf:
+    num_steps: 1
+    direction_condition: embedding   # embedding | sign
+    share_parameters: true
+    hidden_dim: 512
+    num_layers: 2
+    nhead: 8
+    dropout: 0.0
+
+  adapter:
+    enabled: true
+    type: attention                 # attention | mlp
+    hidden_dim: null                # null -> fallback to latent_dim
+    num_layers: 2
+    dropout: 0.1
+    num_heads: 8
+    debug_stats: false
+
+  rxn_class:
+    enabled: false
+    num_classes: 10
+    embedding_dim: null             # null -> fallback to latent_dim
+    inject_urf: true
+    inject_decoder: true
+    strict_missing: true
+    debug_stats: false
+
+  decoder:
+    delta_source: urf               # urf | tf | enc
+    input_mode: fuse                # fuse | add | delta | z1
+
+eval:
+  enabled: true
+  eval_interval: 10
+  batch_size: 128
+  max_batches: null
+  eval_subset_ratio: null
+
+  blind_ode_default: true
+  decoder_eval_modes:
+    # - {name: "tf_blind",  delta_source: "tf",  input_mode: "fuse", blind_ode: true}
+    - {name: "urf_blind", delta_source: "urf", input_mode: "fuse", blind_ode: true}
+
+data:
+  ntoken: 128
+  num_workers: 16
+  prefetch_factor: 8
+  pin_memory: true
+
+  load_delta_b: false
+  load_rxn_smiles_train: false
+  load_rxn_smiles_eval: true
+  overfit_subset_size: 128
+
+  # H5 pipeline
+  h5_local_mode: repack_uncompressed
+  h5_preload_mode: rank_ram
+  h5_rdcc_mb: 1024
+  h5_rdcc_nslots: 2000003
+  train_h5_path: data/uspto_50k/unirxnflow_50k_train.h5
+  eval_h5_path: data/uspto_50k/unirxnflow_50k_test.h5
+
+experiment:
+  wandb: true
+  project: uni_rxn
+  name: urf_joint_v1.1_adapter
+  output_dir: experiments

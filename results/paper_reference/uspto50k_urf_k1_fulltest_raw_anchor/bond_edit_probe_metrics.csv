@@ -1,0 +1,5 @@
+direction,task,status,step,cv_folds,num_samples,num_classes,class_names,accuracy,balanced_accuracy,macro_f1
+forward,bond_edit_count_bucket_1_2_3plus,ok,0,5,5002,3,"['1', '2', '3+']",0.8942423030787685,0.861023454753,0.8670188276087751
+forward,bond_edit_count_bucket_1_2_3plus,ok,1,5,5002,3,"['1', '2', '3+']",0.852858856457417,0.7877184379541421,0.8028972712760519
+retro,bond_edit_count_bucket_1_2_3plus,ok,0,5,5002,3,"['1', '2', '3+']",0.8114754098360656,0.7263269357365848,0.7355138102819222
+retro,bond_edit_count_bucket_1_2_3plus,ok,1,5,5002,3,"['1', '2', '3+']",0.7868852459016393,0.6812207768610786,0.7013375331512738

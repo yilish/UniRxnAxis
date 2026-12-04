@@ -1,0 +1,75 @@
+field,source,status,nonnull,missing,impact
+sample_id,retro labels,available,5007,0,primary join key
+reaction_class,retro labels/stage,available,5007,0,grouping
+bond_edit_count,retro labels/stage,available,5007,0,bond difficulty grouping
+bond_edit_count_bucket,retro labels/stage,available,5007,0,bond difficulty grouping
+official_correct_full,official eval path,available,5007,0,defines wrong/correct labels
+s0_official_correct,intermediate-state decode,available,5007,0,stage trajectory
+smid_official_correct,intermediate-state decode,available,5007,0,stage trajectory
+s1_official_correct,intermediate-state decode,available,5007,0,stage trajectory
+invalid_output,intermediate-state decode S1,available,5007,0,decode quality flag
+source_equal_output,intermediate-state decode S1,available,5007,0,decode quality flag
+zero_edit_output,intermediate-state decode S1,available,5007,0,decode quality flag
+s0_edit_pair_f1,intermediate-state decode,available,5007,0,program/refinement quality
+smid_edit_pair_f1,intermediate-state decode,available,5007,0,program/refinement quality
+s1_edit_pair_f1,intermediate-state decode,available,5007,0,program/refinement quality
+s0_formed_f1,intermediate-state decode,available,5007,0,formed-edge quality
+smid_formed_f1,intermediate-state decode,available,5007,0,formed-edge quality
+s1_formed_f1,intermediate-state decode,available,5007,0,formed-edge quality
+s0_center_atom_f1,intermediate-state decode,available,5007,0,center localization quality
+smid_center_atom_f1,intermediate-state decode,available,5007,0,center localization quality
+s1_center_atom_f1,intermediate-state decode,available,5007,0,center localization quality
+s1_minus_smid_edit_pair_f1,derived from stage metrics,available,5007,0,residual edit gain
+s1_minus_smid_formed_f1,derived from stage metrics,available,5007,0,residual formed gain
+s1_minus_smid_center_atom_f1,derived from stage metrics,available,5007,0,residual center gain
+s1_minus_smid_official_correct,derived from stage metrics,available,5007,0,official residual gain
+smid_minus_s0_edit_pair_f1,derived from stage metrics,available,5007,0,program-stage gain
+smid_minus_s0_formed_f1,derived from stage metrics,available,5007,0,program-stage gain
+smid_minus_s0_center_atom_f1,derived from stage metrics,available,5007,0,program-stage gain
+smid_minus_s0_official_correct,derived from stage metrics,available,5007,0,program-stage gain
+center_mass_ratio,node residual audit,available,5007,0,residual localization
+edit_mass_ratio,node residual audit,available,5007,0,residual localization
+formed_mass_ratio,node residual audit,available,5007,0,residual localization
+broken_mass_ratio,node residual audit,available,5007,0,residual localization
+off_center_mass_ratio,node residual audit,available,5007,0,residual mislocalization
+residual_entropy,node residual audit,available,5007,0,diffuseness/instability
+top3_center_hit,node residual audit,available,5007,0,center hit proxy
+top5_center_hit,node residual audit,available,5007,0,center hit proxy
+mislocalized_residual_score,node residual audit,available,5007,0,mislocalized residual proxy
+node_geometry_risk,node residual audit,unavailable,0,5007,optional precomputed risk score
+suppress_topk_official_drop,mechanism-card causal audit,unavailable,0,5007,necessity proxy
+suppress_topk_edit_drop,mechanism-card causal audit,unavailable,0,5007,necessity proxy
+suppress_topk_formed_drop,mechanism-card causal audit,unavailable,0,5007,necessity proxy
+suppress_topk_center_drop,mechanism-card causal audit,unavailable,0,5007,necessity proxy
+rescue_topk_official_gain,mechanism-card causal audit,unavailable,0,5007,sufficiency proxy
+rescue_topk_edit_gain,mechanism-card causal audit,unavailable,0,5007,sufficiency proxy
+rescue_topk_formed_gain,mechanism-card causal audit,unavailable,0,5007,sufficiency proxy
+rescue_topk_center_gain,mechanism-card causal audit,unavailable,0,5007,sufficiency proxy
+residual_edit_target_error_reduction,reconstruction audit,available,5002,5,edit-edge refinement
+residual_crossing_rate,reconstruction audit,available,5002,5,boundary crossing
+formed_residual_crossing_rate,reconstruction audit,available,4681,326,formed-edge crossing
+edit_residual_crossing_rate,reconstruction audit,available,5002,5,edit-edge crossing
+competing_edge_suppression_rate,reconstruction residual controls,available,686,4321,competing-edge suppression proxy
+wrong_edge_residual_crossing_rate,reconstruction residual controls,available,686,4321,wrong-edge crossing proxy
+s1_edit_score_margin,reconstruction margin audit,available,5002,5,edit-edge margin
+s1_top_non_gt_edit_magnitude,reconstruction margin audit,available,5007,0,wrong competing edge score proxy
+best_alpha,dosage response,available,5007,0,residual dose optimum
+response_type,dosage response,available,5007,0,dose-response class
+proxy_alpha0,dosage response,available,5007,0,alpha path
+proxy_alpha1,dosage response,available,5007,0,alpha path
+proxy_alpha2,dosage response,available,5007,0,alpha path
+alpha1_vs_best_proxy_gap,derived from dosage response,available,5007,0,under/over refinement proxy
+edit_f1_alpha0,dosage response,available,5007,0,alpha path
+edit_f1_alpha1,dosage response,available,5007,0,alpha path
+edit_f1_alpha2,dosage response,available,5007,0,alpha path
+center_f1_alpha0,dosage response,available,5007,0,alpha path
+center_f1_alpha1,dosage response,available,5007,0,alpha path
+center_f1_alpha2,dosage response,available,5007,0,alpha path
+family_program_centroid_distance,family-program centroid audit,available,5007,0,program atypicality
+program_typicality,family-program centroid audit,available,5007,0,program typicality
+program_atypicality,family-program centroid audit,available,5007,0,program atypicality
+delta_z_perp_norm,family-program centroid audit,available,5007,0,residual norm
+delta_z_parallel_norm,family-program centroid audit,available,5007,0,program norm
+delta_z_perp_parallel_norm_ratio,family-program centroid audit,available,5007,0,residual/program ratio
+program_smid_to_s1_edit_gain,family-program centroid audit,available,5007,0,centroid-audit residual gain
+program_smid_to_s1_center_gain,family-program centroid audit,available,5007,0,centroid-audit residual gain

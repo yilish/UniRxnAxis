@@ -1,0 +1,122 @@
+data:
+  eval_h5_path: data/uspto_50k/unirxnflow_50k_test.h5
+  h5_local_mode: repack_uncompressed
+  h5_preload_mode: rank_ram
+  h5_rdcc_mb: 1024
+  h5_rdcc_nslots: 2000003
+  load_delta_b: false
+  load_rxn_smiles_eval: true
+  load_rxn_smiles_train: false
+  ntoken: 128
+  num_workers: 16
+  overfit_subset_size: 128
+  pin_memory: true
+  prefetch_factor: 8
+  train_h5_path: data/uspto_50k/unirxnflow_50k_train.h5
+eval:
+  batch_size: 128
+  blind_ode_default: true
+  decoder_eval_modes:
+  - blind_ode: true
+    delta_source: urf
+    input_mode: fuse
+    name: urf_blind
+  enabled: true
+  eval_interval: 20
+  eval_subset_ratio: null
+  max_batches: null
+experiment:
+  name: urf_joint_v1.1_adapter_forward_1.0_retro_0.0
+  output_dir: experiments
+  project: uni_rxn
+  wandb: true
+model:
+  adapter:
+    debug_stats: false
+    dropout: 0.1
+    enabled: true
+    hidden_dim: null
+    num_heads: 8
+    num_layers: 2
+    type: attention
+  backbone_dropout: 0.1
+  bond_decoder_depth: 3
+  bond_decoder_ff_mult: 2
+  decoder:
+    delta_source: urf
+    input_mode: fuse
+  decoder_direction_scale: 0.1
+  decoder_use_direction: true
+  dummy_element_zero_weight: 1.0
+  flow_train_dummy_slots: 20
+  flow_weight: 0.1
+  latent_dim: 256
+  ntoken: 128
+  pretrain_bond_cc_weight: 1.0
+  pretrain_bond_cd_weight: 1.0
+  pretrain_bond_dd_positive_weight: 1.0
+  pretrain_bond_dd_weight: 1.0
+  pretrain_bond_tgt_mask_mode: target_valid
+  rxn_class:
+    debug_stats: false
+    embedding_dim: null
+    enabled: true
+    inject_decoder: true
+    inject_urf: true
+    num_classes: 10
+    strict_missing: true
+  time_embed_dim: 64
+  urf:
+    direction_condition: embedding
+    dropout: 0.0
+    hidden_dim: 512
+    nhead: 8
+    num_layers: 2
+    num_steps: 0
+    share_parameters: true
+train:
+  allow_tf32: true
+  amp_dtype: bf16
+  amp_enabled: true
+  batch_size: 256
+  ckpt_interval: 20
+  cuda_prefetch: true
+  cudnn_benchmark: true
+  ddp_bucket_cap_mb: 64
+  ddp_find_unused_parameters: false
+  ddp_gradient_as_bucket_view: true
+  device: cuda
+  enable_flash_sdp: false
+  enable_mem_efficient_sdp: false
+  forward_ratio: 1.0
+  grad_clip_norm: 1.0
+  init_ckpt_path: ''
+  init_ckpt_strict: false
+  lambda_cycle: 0.0
+  lambda_forward: 1.0
+  lambda_retro: 1.0
+  learning_rate: 0.0001
+  log_interval: 10
+  lr_scheduler:
+    gamma: 0.5
+    milestones:
+    - 120
+    - 220
+    min_lr: 3.0e-05
+    step_size: 50
+    type: cosine
+    warmup_epochs: 5
+    warmup_start_factor: 0.2
+  num_epochs: 2000
+  retro_ratio: 0.0
+  save_checkpoint: true
+  save_dir: checkpoints
+  save_last_ckpt: true
+  seed: 42
+  torch_compile:
+    dynamic: true
+    enabled: false
+    fullgraph: false
+    mode: max-autotune
+  wandb_log_interval: 10
+  weight_decay: 1.0e-05

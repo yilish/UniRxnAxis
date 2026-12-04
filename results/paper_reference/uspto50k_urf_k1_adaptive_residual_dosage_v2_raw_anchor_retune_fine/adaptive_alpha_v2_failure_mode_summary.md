@@ -1,0 +1,40 @@
+# Adaptive Alpha v2 Failure Mode Summary
+
+| selector | mode | n | rescued | broken | down | stay | up | overshoot down rescues | under up rescues |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| diagnostic_gt_proxy_edit_center | center_mislocalization | 396 | 79 | 0 | 0.212 | 0.750 | 0.038 | 0 | 0 |
+| diagnostic_gt_proxy_edit_center | nonresponsive | 292 | 23 | 0 | 0.086 | 0.829 | 0.086 | 0 | 0 |
+| diagnostic_gt_proxy_edit_center | overshoot | 177 | 53 | 0 | 0.723 | 0.266 | 0.011 | 51 | 0 |
+| diagnostic_gt_proxy_edit_center | program_level_failure | 369 | 64 | 0 | 0.260 | 0.664 | 0.076 | 0 | 0 |
+| diagnostic_gt_proxy_edit_center | residual_misdirection | 721 | 73 | 0 | 0.241 | 0.641 | 0.118 | 0 | 0 |
+| diagnostic_gt_proxy_edit_center | under_refinement | 715 | 132 | 0 | 0.196 | 0.657 | 0.147 | 0 | 45 |
+| diagnostic_oracle_direction_internal_dose | center_mislocalization | 396 | 43 | 0 | 0.212 | 0.750 | 0.038 | 0 | 0 |
+| diagnostic_oracle_direction_internal_dose | nonresponsive | 292 | 11 | 0 | 0.089 | 0.825 | 0.086 | 0 | 0 |
+| diagnostic_oracle_direction_internal_dose | overshoot | 177 | 32 | 0 | 0.814 | 0.169 | 0.017 | 30 | 0 |
+| diagnostic_oracle_direction_internal_dose | program_level_failure | 369 | 33 | 0 | 0.317 | 0.604 | 0.079 | 0 | 0 |
+| diagnostic_oracle_direction_internal_dose | residual_misdirection | 721 | 42 | 0 | 0.330 | 0.553 | 0.117 | 0 | 0 |
+| diagnostic_oracle_direction_internal_dose | under_refinement | 715 | 67 | 0 | 0.197 | 0.657 | 0.145 | 0 | 30 |
+| oof_gb_direction_t0.55_bp2 | center_mislocalization | 396 | 19 | 0 | 0.116 | 0.871 | 0.013 | 0 | 0 |
+| oof_gb_direction_t0.55_bp2 | nonresponsive | 292 | 1 | 0 | 0.014 | 0.945 | 0.041 | 0 | 0 |
+| oof_gb_direction_t0.55_bp2 | overshoot | 177 | 21 | 0 | 0.266 | 0.701 | 0.034 | 21 | 0 |
+| oof_gb_direction_t0.55_bp2 | program_level_failure | 369 | 14 | 0 | 0.125 | 0.840 | 0.035 | 0 | 0 |
+| oof_gb_direction_t0.55_bp2 | residual_misdirection | 721 | 13 | 0 | 0.060 | 0.896 | 0.044 | 0 | 0 |
+| oof_gb_direction_t0.55_bp2 | under_refinement | 715 | 22 | 0 | 0.062 | 0.908 | 0.031 | 0 | 5 |
+| oof_gb_direction_t0.55_bp3 | center_mislocalization | 396 | 19 | 0 | 0.116 | 0.871 | 0.013 | 0 | 0 |
+| oof_gb_direction_t0.55_bp3 | nonresponsive | 292 | 1 | 0 | 0.014 | 0.945 | 0.041 | 0 | 0 |
+| oof_gb_direction_t0.55_bp3 | overshoot | 177 | 21 | 0 | 0.266 | 0.701 | 0.034 | 21 | 0 |
+| oof_gb_direction_t0.55_bp3 | program_level_failure | 369 | 14 | 0 | 0.125 | 0.840 | 0.035 | 0 | 0 |
+| oof_gb_direction_t0.55_bp3 | residual_misdirection | 721 | 13 | 0 | 0.060 | 0.896 | 0.044 | 0 | 0 |
+| oof_gb_direction_t0.55_bp3 | under_refinement | 715 | 22 | 0 | 0.062 | 0.908 | 0.031 | 0 | 5 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | center_mislocalization | 396 | 23 | 0 | 0.081 | 0.899 | 0.020 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | nonresponsive | 292 | 5 | 0 | 0.048 | 0.887 | 0.065 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | overshoot | 177 | 17 | 0 | 0.164 | 0.712 | 0.124 | 16 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | program_level_failure | 369 | 20 | 0 | 0.103 | 0.851 | 0.046 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | residual_misdirection | 721 | 20 | 0 | 0.085 | 0.829 | 0.086 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m-0.2 | under_refinement | 715 | 24 | 0 | 0.045 | 0.906 | 0.049 | 0 | 8 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | center_mislocalization | 396 | 23 | 0 | 0.078 | 0.902 | 0.020 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | nonresponsive | 292 | 5 | 0 | 0.041 | 0.897 | 0.062 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | overshoot | 177 | 17 | 0 | 0.164 | 0.712 | 0.124 | 16 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | program_level_failure | 369 | 20 | 0 | 0.098 | 0.856 | 0.046 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | residual_misdirection | 721 | 20 | 0 | 0.082 | 0.832 | 0.086 | 0 | 0 |
+| rule_s-0.001_c1_q0.4_p10_e2_m0 | under_refinement | 715 | 24 | 0 | 0.045 | 0.908 | 0.048 | 0 | 8 |

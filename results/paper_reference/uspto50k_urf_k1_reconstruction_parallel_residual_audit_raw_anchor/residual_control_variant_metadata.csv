@@ -1,0 +1,18 @@
+variant,residual_kind,repeat,description
+smid,zero,-1,Smid baseline; no residual added.
+true_perp,true,-1,Smid plus the model's own Delta z_perp.
+random_global_norm_r0,random_global_norm,0,"Isotropic random residual, globally norm-matched per sample."
+random_per_token_norm_r0,random_per_token_norm,0,"Random hidden direction at each token, with each token norm matched to true Delta z_perp."
+token_shuffle_r0,token_shuffle,0,True residual vectors shuffled across active tokens within the same sample.
+sample_shuffle_any_r0,sample_shuffle_any,0,"Residual from a different test sample, scaled to recipient norm."
+sample_shuffle_same_class_bucket_r0,sample_shuffle_same_class_bucket,0,"Residual from another sample with same reaction class and H5 bond-edit bucket when available, scaled to recipient norm."
+random_global_norm_r1,random_global_norm,1,"Isotropic random residual, globally norm-matched per sample."
+random_per_token_norm_r1,random_per_token_norm,1,"Random hidden direction at each token, with each token norm matched to true Delta z_perp."
+token_shuffle_r1,token_shuffle,1,True residual vectors shuffled across active tokens within the same sample.
+sample_shuffle_any_r1,sample_shuffle_any,1,"Residual from a different test sample, scaled to recipient norm."
+sample_shuffle_same_class_bucket_r1,sample_shuffle_same_class_bucket,1,"Residual from another sample with same reaction class and H5 bond-edit bucket when available, scaled to recipient norm."
+random_global_norm_r2,random_global_norm,2,"Isotropic random residual, globally norm-matched per sample."
+random_per_token_norm_r2,random_per_token_norm,2,"Random hidden direction at each token, with each token norm matched to true Delta z_perp."
+token_shuffle_r2,token_shuffle,2,True residual vectors shuffled across active tokens within the same sample.
+sample_shuffle_any_r2,sample_shuffle_any,2,"Residual from a different test sample, scaled to recipient norm."
+sample_shuffle_same_class_bucket_r2,sample_shuffle_same_class_bucket,2,"Residual from another sample with same reaction class and H5 bond-edit bucket when available, scaled to recipient norm."

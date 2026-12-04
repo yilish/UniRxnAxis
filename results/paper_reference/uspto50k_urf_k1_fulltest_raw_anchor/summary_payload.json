@@ -1,0 +1,182 @@
+{
+  "reaction_class": [
+    {
+      "direction": "forward",
+      "step": 0,
+      "accuracy": 0.8697823047733173,
+      "balanced_accuracy": 0.7827524205997899,
+      "macro_f1": 0.7944234253785389
+    },
+    {
+      "direction": "forward",
+      "step": 1,
+      "accuracy": 0.8280407429598562,
+      "balanced_accuracy": 0.7020974750736346,
+      "macro_f1": 0.726600643062412
+    },
+    {
+      "direction": "retro",
+      "step": 0,
+      "accuracy": 0.8222488516077492,
+      "balanced_accuracy": 0.7059470756364313,
+      "macro_f1": 0.7303871812476548
+    },
+    {
+      "direction": "retro",
+      "step": 1,
+      "accuracy": 0.7647293788695826,
+      "balanced_accuracy": 0.6176344825481773,
+      "macro_f1": 0.6538743310078533
+    }
+  ],
+  "bond_edit_probe": [
+    {
+      "direction": "forward",
+      "task": "bond_edit_count_bucket_1_2_3plus",
+      "status": "ok",
+      "step": 0,
+      "cv_folds": 5,
+      "num_samples": 5002,
+      "num_classes": 3,
+      "class_names": [
+        "1",
+        "2",
+        "3+"
+      ],
+      "accuracy": 0.8942423030787685,
+      "balanced_accuracy": 0.861023454753,
+      "macro_f1": 0.8670188276087751
+    },
+    {
+      "direction": "forward",
+      "task": "bond_edit_count_bucket_1_2_3plus",
+      "status": "ok",
+      "step": 1,
+      "cv_folds": 5,
+      "num_samples": 5002,
+      "num_classes": 3,
+      "class_names": [
+        "1",
+        "2",
+        "3+"
+      ],
+      "accuracy": 0.852858856457417,
+      "balanced_accuracy": 0.7877184379541421,
+      "macro_f1": 0.8028972712760519
+    },
+    {
+      "direction": "retro",
+      "task": "bond_edit_count_bucket_1_2_3plus",
+      "status": "ok",
+      "step": 0,
+      "cv_folds": 5,
+      "num_samples": 5002,
+      "num_classes": 3,
+      "class_names": [
+        "1",
+        "2",
+        "3+"
+      ],
+      "accuracy": 0.8114754098360656,
+      "balanced_accuracy": 0.7263269357365848,
+      "macro_f1": 0.7355138102819222
+    },
+    {
+      "direction": "retro",
+      "task": "bond_edit_count_bucket_1_2_3plus",
+      "status": "ok",
+      "step": 1,
+      "cv_folds": 5,
+      "num_samples": 5002,
+      "num_classes": 3,
+      "class_names": [
+        "1",
+        "2",
+        "3+"
+      ],
+      "accuracy": 0.7868852459016393,
+      "balanced_accuracy": 0.6812207768610786,
+      "macro_f1": 0.7013375331512738
+    }
+  ],
+  "final_correctness_probe": [
+    {
+      "direction": "forward",
+      "task": "final_correctness",
+      "status": "ok",
+      "step": 0,
+      "cv_folds": 5,
+      "num_samples": 5007,
+      "num_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "accuracy": 0.8753744757339724,
+      "balanced_accuracy": 0.5645618063528511,
+      "macro_f1": 0.9322033898305084
+    },
+    {
+      "direction": "forward",
+      "task": "final_correctness",
+      "status": "ok",
+      "step": 1,
+      "cv_folds": 5,
+      "num_samples": 5007,
+      "num_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "accuracy": 0.8825644098262433,
+      "balanced_accuracy": 0.5278427211263033,
+      "macro_f1": 0.9371122994652407
+    },
+    {
+      "direction": "retro",
+      "task": "final_correctness",
+      "status": "ok",
+      "step": 0,
+      "cv_folds": 5,
+      "num_samples": 5007,
+      "num_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "accuracy": 0.6632714200119832,
+      "balanced_accuracy": 0.5946047033643933,
+      "macro_f1": 0.7611221309152735
+    },
+    {
+      "direction": "retro",
+      "task": "final_correctness",
+      "status": "ok",
+      "step": 1,
+      "cv_folds": 5,
+      "num_samples": 5007,
+      "num_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "accuracy": 0.664869183143599,
+      "balanced_accuracy": 0.5748790227859996,
+      "macro_f1": 0.7732432432432432
+    }
+  ],
+  "bond_edit_label_balance": {
+    "1": 539,
+    "2": 3069,
+    "3+": 1394
+  },
+  "forward_final_correctness_balance": {
+    "0": 585,
+    "1": 4422
+  },
+  "retro_final_correctness_balance": {
+    "0": 1782,
+    "1": 3225
+  },
+  "formed_broken_signature_probe_note": "skipped: least-populated signature class has <2 samples"
+}

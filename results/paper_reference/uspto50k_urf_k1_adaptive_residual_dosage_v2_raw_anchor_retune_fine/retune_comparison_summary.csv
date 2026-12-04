@@ -1,0 +1,3 @@
+run,alpha_grid_n,fixed_alpha1_official,best_fixed_alpha,best_fixed_official,oracle_official,oracle_rescuable,best_rule,best_rule_official,best_rule_rescued,best_rule_broken,best_oof,best_oof_official,best_oof_rescued,best_oof_broken
+old_raw_anchor_grid,8,0.6440982624325944,1.0,0.6440982624325944,0.6870381465947674,215,rule_s0.0005_c2_q0.55_p10_e1_m0,0.6472937886958259,16,0,oof_logistic_peralpha_t0.02_d0,0.6528859596564809,49,5
+retune_fine_grid,15,0.6440982624325944,0.875,0.6440982624325944,0.6934291991212302,247,rule_s-0.001_c1_q0.4_p10_e2_m-0.2,0.6528859596564809,46,2,oof_gb_direction_t0.55_bp2,0.6532854004393849,50,4

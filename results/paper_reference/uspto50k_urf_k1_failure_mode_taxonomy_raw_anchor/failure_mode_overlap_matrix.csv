@@ -1,0 +1,11 @@
+,program_level_failure,center_mislocalization,competing_edge_failure,under_refinement,overshoot,nonresponsive,refinement_level_failure,template_or_prototype_insufficiency,program_atypical_hard_case,residual_instability_high_risk
+program_level_failure,183.0,92.0,121.0,21.0,35.0,71.0,0.0,24.0,60.0,100.0
+center_mislocalization,92.0,396.0,76.0,9.0,20.0,115.0,286.0,12.0,45.0,394.0
+competing_edge_failure,121.0,76.0,699.0,91.0,123.0,98.0,218.0,55.0,52.0,89.0
+under_refinement,21.0,9.0,91.0,107.0,9.0,21.0,32.0,1.0,8.0,13.0
+overshoot,35.0,20.0,123.0,9.0,177.0,0.0,67.0,10.0,4.0,26.0
+nonresponsive,71.0,115.0,98.0,21.0,0.0,279.0,187.0,0.0,47.0,119.0
+refinement_level_failure,0.0,286.0,218.0,32.0,67.0,187.0,1106.0,7.0,0.0,311.0
+template_or_prototype_insufficiency,24.0,12.0,55.0,1.0,10.0,0.0,7.0,116.0,1.0,13.0
+program_atypical_hard_case,60.0,45.0,52.0,8.0,4.0,47.0,0.0,1.0,60.0,48.0
+residual_instability_high_risk,100.0,394.0,89.0,13.0,26.0,119.0,311.0,13.0,48.0,435.0

@@ -1,0 +1,38 @@
+{
+  "checkpoint": "/home/yshen7/dev/FlowNERF/experiments/20260313-164030_urf_joint_v1.1_adapter/flow_nerf_baseline_epoch_1809.pt",
+  "config": "/home/yshen7/dev/FlowNERF/experiments/20260313-164030_urf_joint_v1.1_adapter/config.yaml",
+  "split": "test",
+  "direction": "retro",
+  "num_selected_samples": 5007,
+  "max_samples_arg": 0,
+  "batch_size": 128,
+  "seed": 0,
+  "device": "cuda",
+  "s0_source": "raw_anchor",
+  "write_edge_rows": false,
+  "betas": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "skipped": {
+    "num_batches": 40,
+    "num_samples": 5007,
+    "num_skipped_samples": 0,
+    "num_degenerate_g": 0,
+    "num_nonfinite_g": 0
+  },
+  "control_meta": {
+    "same_class_shuffle_status": "available_within_batch",
+    "same_class_num_replaced": 4682,
+    "same_class_num_unchanged": 325,
+    "same_class_num_singleton": 39
+  },
+  "support_preconditioner_hypothesis": true,
+  "support_reason": "true-residual official gain=+0.0138; true-minus-best-control=+0.0166"
+}

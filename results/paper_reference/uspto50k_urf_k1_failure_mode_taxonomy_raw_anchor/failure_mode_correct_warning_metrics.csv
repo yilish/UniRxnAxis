@@ -1,0 +1,4 @@
+warning_mode,correct_count,correct_fraction
+correct_but_diffuse,1140,0.35348837209302325
+correct_but_program_atypical,814,0.2524031007751938
+correct_but_low_margin,317,0.09829457364341085

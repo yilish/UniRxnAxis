@@ -1,0 +1,29 @@
+# Model weights are distributed as release assets, not in git (see REPRODUCIBILITY.md).
+checkpoints/
+*.pt
+*.pth
+
+# Preprocessed datasets are rebuilt by reproduce/00_build_h5.sh
+data/uspto_50k/*.h5
+data/uspto_mit/
+data/raw_50k_2048/
+
+# Audit outputs
+analysis/readout/outputs/
+experiments/rebuttal_444/results/
+results/local_run/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs / scheduler artifacts
+logs/
+wandb/
+nohup.out
+*.o[0-9]*
+*.e[0-9]*
+*.po[0-9]*
+*.pe[0-9]*

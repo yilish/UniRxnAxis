@@ -1,0 +1,3 @@
+state,tensor_name,shape,dtype,requires_grad,meaning
+Smid,endpoint_latent_H,1x128x256,torch.float32,True,decoder-facing endpoint latent H = S0 + Delta z_parallel; gradients are d continuous bond score / dH
+Smid,bond_score,1x128x128,torch.float32,True,"continuous decoder bond score from bond_decoder(return_logits=True), not a calibrated probability"

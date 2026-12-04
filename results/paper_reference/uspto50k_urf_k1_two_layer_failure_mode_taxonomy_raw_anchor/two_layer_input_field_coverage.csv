@@ -1,0 +1,36 @@
+field,meaning,status,nonnull,missing
+sample_id,join key,available,5007,0
+reaction_class,grouping,available,5007,0
+bond_edit_count_bucket,grouping,available,5007,0
+official_correct,correct/wrong split,available,5007,0
+primary_failure_mode,endpoint primary mode,available,1782,3225
+all_failure_modes,endpoint multilabel modes,available,1782,3225
+confidence_of_assignment,endpoint assignment confidence,available,5007,0
+s0_edit_pair_f1,S0 anchor quality,available,5007,0
+s0_center_atom_f1,S0 anchor center quality,available,5007,0
+smid_edit_pair_f1,program-stage edit quality,available,5007,0
+smid_center_atom_f1,program-stage center quality,available,5007,0
+s1_edit_pair_f1,endpoint edit quality,available,5007,0
+s1_center_atom_f1,endpoint center quality,available,5007,0
+smid_minus_s0_edit_pair_f1,program edit gain,available,5007,0
+s1_minus_smid_edit_pair_f1,residual edit gain,available,5007,0
+program_atypicality,family-program atypicality,available,5007,0
+family_program_centroid_distance,centroid distance,available,5007,0
+delta_z_parallel_norm,program amplitude,available,5007,0
+delta_z_perp_norm,residual amplitude,available,5007,0
+delta_z_perp_parallel_norm_ratio,residual/program ratio,available,5007,0
+center_mass_ratio,residual center localization,available,5007,0
+off_center_mass_ratio,off-center residual mass,available,5007,0
+residual_entropy,residual diffuseness,available,5007,0
+top3_center_hit,top-k center hit,available,5007,0
+top5_center_hit,top-k center hit,available,5007,0
+residual_edit_target_error_reduction,decoder reconstruction target movement,available,5002,5
+competing_edge_suppression_rate,competing-edge suppression proxy,available,686,4321
+wrong_edge_residual_crossing_rate,wrong-edge crossing proxy,available,686,4321
+s1_edit_score_margin,decoder edit margin,available,5002,5
+response_type,residual dosage class,available,5007,0
+best_alpha,residual dose optimum,available,5007,0
+alpha1_vs_best_proxy_gap,dose gap,available,5007,0
+gt_edit_target_aligned_d_perp_mean,gradient directional derivative on GT edit edges,available,1023,3984
+gt_edit_cos_grad_perp_mean,gradient/residual alignment on GT edit edges,available,1023,3984
+cycle_reactant_s1_closure_distance,optional cycle consistency feature,unavailable,0,5007

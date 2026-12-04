@@ -1,0 +1,2 @@
+num_samples,formed_edges_mean,broken_edges_mean,changed_order_edges_mean,gt_edit_edges_mean,competing_edges_selected_mean,random_non_edit_edges_selected_mean,active_pairs_mean,formed_edges_sum,broken_edges_sum,changed_order_edges_sum,gt_edit_edges_sum,competing_edges_selected_sum,random_non_edit_edges_selected_sum,active_pairs_sum
+1024,2.8056640625,0.796875,0.2099609375,3.8125,5.0,5.0,401.60546875,2873,816,215,3904,5120,5120,411244

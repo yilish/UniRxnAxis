@@ -1,0 +1,12 @@
+endpoint_failure_mode,anchor_mislocalization,decoder_realization_failure,latent_high_risk_untyped,latent_nonresponsive,program_atypicality,program_undercommitment,residual_insufficiency,residual_misdirection,residual_mislocalization,residual_overdrive,residual_template_like_failure,wrong_program_commitment
+center_mislocalization,162,0,0,117,137,206,183,36,396,20,134,82
+competing_edge_failure,473,49,51,109,188,467,51,99,76,123,19,200
+nonresponsive,112,78,0,279,97,112,145,44,115,0,164,83
+overshoot,121,13,0,0,48,114,12,16,20,177,5,34
+program_atypical_hard_case,60,0,0,47,60,60,0,23,45,4,0,58
+program_level_failure,179,11,0,72,183,183,0,39,92,35,0,135
+refinement_level_failure,220,403,61,197,175,187,622,58,286,67,365,0
+residual_instability_high_risk,184,14,0,121,148,222,199,36,394,26,139,89
+template_or_prototype_insufficiency,96,71,0,0,26,102,7,0,12,10,0,2
+under_refinement,77,0,7,26,33,76,17,11,9,9,2,39
+untyped_proxy_insufficient,28,53,0,0,9,22,0,0,0,0,2,0

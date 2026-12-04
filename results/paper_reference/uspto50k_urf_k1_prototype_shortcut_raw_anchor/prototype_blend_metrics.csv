@@ -1,0 +1,16 @@
+label_type,target_value,prototype_variant,alpha,overall_accuracy,target_accuracy,non_target_accuracy,num_target,num_non_target,s0_source
+reaction_class,3,class_subspace_projection,0.0,0.6440982624325944,0.562610229276896,0.6545045045045045,567,4440,raw_anchor
+reaction_class,3,class_subspace_projection,0.25,0.6432993808667865,0.5555555555555556,0.6545045045045045,567,4440,raw_anchor
+reaction_class,3,class_subspace_projection,0.5,0.6409027361693629,0.5343915343915344,0.6545045045045045,567,4440,raw_anchor
+reaction_class,3,class_subspace_projection,0.75,0.6211304174156181,0.35978835978835977,0.6545045045045045,567,4440,raw_anchor
+reaction_class,3,class_subspace_projection,1.0,0.5931695626123428,0.1128747795414462,0.6545045045045045,567,4440,raw_anchor
+reaction_class,6,class_subspace_projection,0.0,0.6440982624325944,0.5461165048543689,0.6633994740616782,824,4183,raw_anchor
+reaction_class,6,class_subspace_projection,0.25,0.6446974236069503,0.5497572815533981,0.6633994740616782,824,4183,raw_anchor
+reaction_class,6,class_subspace_projection,0.5,0.6444977032154983,0.5485436893203883,0.6633994740616782,824,4183,raw_anchor
+reaction_class,6,class_subspace_projection,0.75,0.6087477531455961,0.3313106796116505,0.6633994740616782,824,4183,raw_anchor
+reaction_class,6,class_subspace_projection,1.0,0.5751947273816657,0.12742718446601942,0.6633994740616782,824,4183,raw_anchor
+bond_edit_count_bucket,3+,bond_subspace_projection,0.0,0.6440982624325944,0.5193687230989957,0.6922225297536673,1394,3613,raw_anchor
+bond_edit_count_bucket,3+,bond_subspace_projection,0.25,0.6436988216496904,0.5179340028694405,0.6922225297536673,1394,3613,raw_anchor
+bond_edit_count_bucket,3+,bond_subspace_projection,0.5,0.6373077691232275,0.4949784791965567,0.6922225297536673,1394,3613,raw_anchor
+bond_edit_count_bucket,3+,bond_subspace_projection,0.75,0.5638106650689035,0.2309899569583931,0.6922225297536673,1394,3613,raw_anchor
+bond_edit_count_bucket,3+,bond_subspace_projection,1.0,0.5084881166367086,0.032281205164992825,0.6922225297536673,1394,3613,raw_anchor

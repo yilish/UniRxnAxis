@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "checkpoint": "/home/yshen7/dev/FlowNERF/experiments/20260313-164030_urf_joint_v1.1_adapter/flow_nerf_baseline_epoch_1809.pt",
+    "config": "/home/yshen7/dev/FlowNERF/experiments/20260313-164030_urf_joint_v1.1_adapter/config.yaml",
+    "split": "test",
+    "direction": "retro",
+    "num_selected_samples": 5007,
+    "max_samples_arg": 0,
+    "batch_size": 128,
+    "seed": 0,
+    "device": "cuda",
+    "s0_source": "raw_anchor",
+    "write_edge_rows": false,
+    "betas": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "skipped": {
+      "num_batches": 40,
+      "num_samples": 5007,
+      "num_skipped_samples": 0,
+      "num_degenerate_g": 0,
+      "num_nonfinite_g": 0
+    },
+    "control_meta": {
+      "same_class_shuffle_status": "available_within_batch",
+      "same_class_num_replaced": 4682,
+      "same_class_num_unchanged": 325,
+      "same_class_num_singleton": 39
+    },
+    "support_preconditioner_hypothesis": true,
+    "support_reason": "true-residual official gain=+0.0138; true-minus-best-control=+0.0166"
+  },
+  "rows": [
+    {
+      "variant": "true_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.6440982624325944,
+      "edit_pair_f1": 0.886797123251782,
+      "formed_f1": 0.8867599629928048,
+      "broken_f1": 0.9844218094667465,
+      "center_atom_f1": 0.9417737322170417,
+      "edit_count_match_rate": 0.8484122228879568
+    },
+    {
+      "variant": "residual_only",
+      "num_samples": 5007,
+      "official_accuracy": 0.6303175554224086,
+      "edit_pair_f1": 0.8798582881002136,
+      "formed_f1": 0.8761454694333549,
+      "broken_f1": 0.9818920178416882,
+      "center_atom_f1": 0.9370515440828062,
+      "edit_count_match_rate": 0.8370281605751947
+    },
+    {
+      "variant": "anti_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.384262033153585,
+      "edit_pair_f1": 0.43455320885400445,
+      "formed_f1": 0.22190279027148213,
+      "broken_f1": 0.8601957259836229,
+      "center_atom_f1": 0.6275866899457347,
+      "edit_count_match_rate": 0.5690033952466547
+    },
+    {
+      "variant": "random_global_norm_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.6275214699420811,
+      "edit_pair_f1": 0.8781782653947303,
+      "formed_f1": 0.8733322411880738,
+      "broken_f1": 0.9819585913055057,
+      "center_atom_f1": 0.9358179070943979,
+      "edit_count_match_rate": 0.8348312362692231
+    },
+    {
+      "variant": "random_per_token_norm_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.6209306970241661,
+      "edit_pair_f1": 0.8693504673178156,
+      "formed_f1": 0.8598291093359881,
+      "broken_f1": 0.981625723986419,
+      "center_atom_f1": 0.9302750072273382,
+      "edit_count_match_rate": 0.8284401837427602
+    },
+    {
+      "variant": "sample_shuffle_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.6089474735370481,
+      "edit_pair_f1": 0.8670016966098258,
+      "formed_f1": 0.8593314462680448,
+      "broken_f1": 0.9798948139271686,
+      "center_atom_f1": 0.93017914194371,
+      "edit_count_match_rate": 0.8226482923906531
+    },
+    {
+      "variant": "same_class_shuffle_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.5989614539644498,
+      "edit_pair_f1": 0.8660460750218888,
+      "formed_f1": 0.8578971523185455,
+      "broken_f1": 0.9807602689567939,
+      "center_atom_f1": 0.9293435874166677,
+      "edit_count_match_rate": 0.8144597563411224
+    },
+    {
+      "variant": "token_shuffle_parallel",
+      "num_samples": 5007,
+      "official_accuracy": 0.5690033952466547,
+      "edit_pair_f1": 0.8528299843816024,
+      "formed_f1": 0.843636071762278,
+      "broken_f1": 0.9772318753744758,
+      "center_atom_f1": 0.9254263636546467,
+      "edit_count_match_rate": 0.7910924705412422
+    }
+  ]
+}

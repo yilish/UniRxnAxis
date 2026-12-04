@@ -1,0 +1,11 @@
+primary_failure_mode,count,fraction_of_wrong
+competing_edge_failure,558,0.31313131313131315
+refinement_level_failure,483,0.27104377104377103
+center_mislocalization,304,0.17059483726150393
+program_level_failure,183,0.1026936026936027
+nonresponsive,108,0.06060606060606061
+untyped_proxy_insufficient,70,0.03928170594837262
+template_or_prototype_insufficiency,37,0.020763187429854096
+overshoot,29,0.01627384960718294
+under_refinement,9,0.005050505050505051
+residual_instability_high_risk,1,0.0005611672278338945

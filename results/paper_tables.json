@@ -1,0 +1,500 @@
+{
+  "_comment": [
+    "Machine-checkable map from published table cells to the file and column that produce them.",
+    "`paper` is the value printed in arXiv:2611.21423v1. `extract` says how to recover it:",
+    "  dir     - output directory name under the run root (and under results/paper_reference/)",
+    "  file    - file inside that directory",
+    "  where   - column==value filters selecting one row",
+    "  column  - column to read",
+    "reproduce/compare_to_paper.py re-extracts every entry from a fresh run and diffs it",
+    "against both `paper` and the shipped reference run."
+  ],
+  "entries": [
+    {
+      "table": "4",
+      "cell": "retro S0 top-1",
+      "paper": 0.0405,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "retro",
+          "stage": "s0"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "4",
+      "cell": "retro S_mid top-1",
+      "paper": 0.0997,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "retro",
+          "stage": "smid"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "4",
+      "cell": "retro S1 top-1",
+      "paper": 0.6441,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "retro",
+          "stage": "s1"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "4",
+      "cell": "retro S0+dz_perp top-1",
+      "paper": 0.6303,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_vs_residual_raw_anchor",
+        "file": "metrics.csv",
+        "where": {
+          "direction": "retro",
+          "variant": "residual_only"
+        },
+        "column": "accuracy"
+      }
+    },
+    {
+      "table": "4",
+      "cell": "retro z_target top-1",
+      "paper": 0.111,
+      "extract": {
+        "dir": "uspto50k_urf_k1_target_encoder_oracle_raw_anchor",
+        "file": "target_encoder_oracle_metrics.csv",
+        "where": {
+          "direction": "retro",
+          "variant": "target_encoder_oracle"
+        },
+        "column": "official_exact_match"
+      }
+    },
+    {
+      "table": "20",
+      "cell": "forward S0 top-1",
+      "paper": 0.8694,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "forward",
+          "stage": "s0"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "20",
+      "cell": "forward S_mid top-1",
+      "paper": 0.8816,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "forward",
+          "stage": "smid"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "20",
+      "cell": "forward S1 top-1",
+      "paper": 0.8832,
+      "extract": {
+        "dir": "uspto50k_urf_k1_intermediate_state_decode_raw_anchor",
+        "file": "stage_decode_metrics.csv",
+        "where": {
+          "direction": "forward",
+          "stage": "s1"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "3",
+      "cell": "forward mean cos(g,dz)",
+      "paper": 0.3282,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "forward"
+        },
+        "column": "mean_cos"
+      }
+    },
+    {
+      "table": "3",
+      "cell": "forward mean r_perp",
+      "paper": 0.9322,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "forward"
+        },
+        "column": "mean_r_perp_per_sample"
+      }
+    },
+    {
+      "table": "3",
+      "cell": "retro mean cos(g,dz)",
+      "paper": 0.6273,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "retro"
+        },
+        "column": "mean_cos"
+      }
+    },
+    {
+      "table": "3",
+      "cell": "retro mean r_perp",
+      "paper": 0.7405,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "retro"
+        },
+        "column": "mean_r_perp_per_sample"
+      }
+    },
+    {
+      "table": "14",
+      "cell": "forward norm ratio",
+      "paper": 0.9307,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "forward"
+        },
+        "column": "ratio_mean_perp_norm_to_mean_delta_norm"
+      }
+    },
+    {
+      "table": "14",
+      "cell": "retro norm ratio",
+      "paper": 0.6859,
+      "extract": {
+        "dir": "uspto50k_urf_k1_delta_z_analysis_raw_anchor",
+        "file": "delta_z_aggregation_audit.csv",
+        "where": {
+          "direction": "retro"
+        },
+        "column": "ratio_mean_perp_norm_to_mean_delta_norm"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "full S1",
+      "paper": 0.6441,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "true"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "norm global",
+      "paper": 0.1007,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "random_global_norm"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "norm per-token",
+      "paper": 0.1022,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "random_per_token_norm"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "shuffle token",
+      "paper": 0.0855,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "token_shuffle"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "shuffle sample",
+      "paper": 0.1162,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "sample_shuffle_any"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "5",
+      "cell": "shuffle same-class",
+      "paper": 0.1188,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "sample_shuffle_same_class_bucket"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "7A",
+      "cell": "target edit crossing",
+      "paper": 0.5217,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "reconstruction_crossing_metrics.csv",
+        "where": {
+          "scope": "all",
+          "group_type": "all",
+          "metric_family": "decoder_edit"
+        },
+        "column": "rate"
+      }
+    },
+    {
+      "table": "7A",
+      "cell": "competitors suppressed",
+      "paper": 0.8525,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "reconstruction_crossing_metrics.csv",
+        "where": {
+          "scope": "all",
+          "group_type": "all",
+          "metric_family": "competing_smid_fp"
+        },
+        "column": "rate"
+      }
+    },
+    {
+      "table": "7A",
+      "cell": "target formed crossing",
+      "paper": 0.6054,
+      "extract": {
+        "dir": "uspto50k_urf_k1_reconstruction_parallel_residual_audit_raw_anchor",
+        "file": "residual_control_kind_summary.csv",
+        "where": {
+          "residual_kind": "true"
+        },
+        "column": "formed_crossing_rate"
+      }
+    },
+    {
+      "table": "10",
+      "cell": "alpha=0",
+      "paper": 0.0997,
+      "extract": {
+        "dir": "uspto50k_urf_k1_residual_dosage_response_raw_anchor",
+        "file": "dosage_global_metrics.csv",
+        "where": {
+          "alpha": "0.0"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "10",
+      "cell": "alpha=0.25",
+      "paper": 0.459,
+      "extract": {
+        "dir": "uspto50k_urf_k1_residual_dosage_response_raw_anchor",
+        "file": "dosage_global_metrics.csv",
+        "where": {
+          "alpha": "0.25"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "10",
+      "cell": "alpha=0.5",
+      "paper": 0.6369,
+      "extract": {
+        "dir": "uspto50k_urf_k1_residual_dosage_response_raw_anchor",
+        "file": "dosage_global_metrics.csv",
+        "where": {
+          "alpha": "0.5"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "10",
+      "cell": "alpha=1",
+      "paper": 0.6441,
+      "extract": {
+        "dir": "uspto50k_urf_k1_residual_dosage_response_raw_anchor",
+        "file": "dosage_global_metrics.csv",
+        "where": {
+          "alpha": "1.0"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "10",
+      "cell": "alpha=2",
+      "paper": 0.6345,
+      "extract": {
+        "dir": "uspto50k_urf_k1_residual_dosage_response_raw_anchor",
+        "file": "dosage_global_metrics.csv",
+        "where": {
+          "alpha": "2.0"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "true parallel",
+      "paper": 0.6441,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "true_parallel"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "residual only",
+      "paper": 0.6303,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "residual_only"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "anti-parallel",
+      "paper": 0.3843,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "anti_parallel"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "random global-norm",
+      "paper": 0.6275,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "random_global_norm_parallel"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "random per-token",
+      "paper": 0.6209,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "random_per_token_norm_parallel"
+        },
+        "column": "official_accuracy"
+      }
+    },
+    {
+      "table": "27",
+      "cell": "sample-shuffled",
+      "paper": 0.6089,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "sample_shuffle_parallel"
+        },
+        "column": "official_accuracy"
+      },
+      "stochastic": true,
+      "stochastic_note": "torch.randperm under a seeded CUDA generator; reproduces bit-exactly on a given machine but drew different permutations in the archived run"
+    },
+    {
+      "table": "27",
+      "cell": "same-class shuffled",
+      "paper": 0.599,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "same_class_shuffle_parallel"
+        },
+        "column": "official_accuracy"
+      },
+      "stochastic": true,
+      "stochastic_note": "torch.randperm under a seeded CUDA generator; reproduces bit-exactly on a given machine but drew different permutations in the archived run"
+    },
+    {
+      "table": "27",
+      "cell": "token-shuffled",
+      "paper": 0.569,
+      "extract": {
+        "dir": "uspto50k_urf_k1_parallel_preconditioner_raw_anchor",
+        "file": "parallel_control_summary.csv",
+        "where": {
+          "variant": "token_shuffle_parallel"
+        },
+        "column": "official_accuracy"
+      },
+      "stochastic": true,
+      "stochastic_note": "torch.randperm under a seeded CUDA generator; reproduces bit-exactly on a given machine but drew different permutations in the archived run"
+    }
+  ]
+}

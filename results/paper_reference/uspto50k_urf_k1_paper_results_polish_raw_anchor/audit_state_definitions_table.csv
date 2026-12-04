@@ -1,0 +1,11 @@
+state,definition,source,uses_z_target_or_audit_decomposition
+S0,Pre-update pooled latent state / decoder-facing start state.,Trained model trajectory,No
+S1 / full,Post-update pooled latent state; natural full model endpoint.,Trained model trajectory,No
+z_target,Encoded ground-truth endpoint latent.,Ground-truth endpoint encoder,Yes
+g = z_target - S0,Endpoint direction used for projection.,Derived from S0 and z_target,Yes
+Delta z = S1 - S0,Model update displacement.,Derived from trajectory,No
+Delta z_parallel,Projection of Delta z onto g.,Audit decomposition,Yes
+Delta z_perp,Residual component Delta z - Delta z_parallel.,Audit decomposition,Yes
+Smid,S0 + Delta z_parallel; program-stage counterfactual.,Audit intervention,Yes
+residual_only,S0 + Delta z_perp; residual-only counterfactual.,Audit intervention,Yes
+S(alpha),Smid + alpha Delta z_perp; residual dosage path.,Audit intervention,Yes

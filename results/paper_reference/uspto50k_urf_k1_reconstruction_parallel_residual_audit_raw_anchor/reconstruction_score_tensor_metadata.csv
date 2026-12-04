@@ -1,0 +1,16 @@
+stage,tensor_name,shape,dtype,meaning,official_decode_use
+s0,bond_score,80x128x128,torch.float32,continuous predicted target-bond value from decoder bond_decoder(return_logits=True),rounded then clamped to integer bond order 0..4 before tensor-to-molecule export
+s0,element,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s0,aroma,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s0,charge,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s0,bond,80x128x128,torch.int8,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+smid,bond_score,80x128x128,torch.float32,continuous predicted target-bond value from decoder bond_decoder(return_logits=True),rounded then clamped to integer bond order 0..4 before tensor-to-molecule export
+smid,element,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+smid,aroma,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+smid,charge,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+smid,bond,80x128x128,torch.int8,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s1,bond_score,80x128x128,torch.float32,continuous predicted target-bond value from decoder bond_decoder(return_logits=True),rounded then clamped to integer bond order 0..4 before tensor-to-molecule export
+s1,element,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s1,aroma,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s1,charge,80x128,torch.int64,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path
+s1,bond,80x128x128,torch.int8,decoder output tensor used by official eval path,passed through _eval_sample/result2mol path

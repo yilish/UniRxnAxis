@@ -1,0 +1,185 @@
+train:
+  batch_size: 512
+  seed: 42
+  device: cuda
+
+  # AMP / numeric
+  amp_enabled: true
+  amp_dtype: bf16          # bf16 | fp16
+  allow_tf32: true
+  cudnn_benchmark: true
+  grad_clip_norm: 1.0
+  cuda_prefetch: true
+
+  # DDP communication tuning
+  ddp_find_unused_parameters: false
+  ddp_gradient_as_bucket_view: true
+  ddp_bucket_cap_mb: 64
+
+  # Optional graph compile (try true if PyTorch>=2.1 and kernels are stable)
+  torch_compile:
+    enabled: false
+    mode: max-autotune
+    fullgraph: false
+    dynamic: true
+
+  # Optimizer
+  learning_rate: 3.0e-4
+  decoder_lr: 3.0e-4
+  weight_decay: 1.0e-4
+
+  # 3-stage schedule
+  stage1_epochs: 10
+  stage2_epochs: 0
+  stage3_epochs: 0
+
+  stage1_lr: 3.0e-4
+  # Used only when flowb.stage1_use_pretrain_tf=true.
+  stage1_pretrain_tf_lr: 1.0e-4
+  stage1_full_unfreeze: false
+  stage1_full_unfreeze_lr: 1.0e-4
+  stage2_lr: 3.0e-4
+  stage3_flow_lr: 1.0e-4
+  stage3_decoder_lr: 3.0e-5
+  delta_fuser_as_backbone: true
+
+  # Stage-3 joint weighting
+  stage3_lambda_flow: 1.0
+  stage3_lambda_bond: 1.0
+  stage3_lambda_element: 1.0
+  stage3_lambda_charge: 1.0
+  stage3_lambda_aroma: 1.0
+
+  # Stage-3 latent scheduled sampling
+  latent_ss_enabled: true
+  latent_ss_warmup_epochs: 2
+  latent_ss_transition_epochs: 50
+  latent_ss_sample_level: true
+
+  # Logging / checkpointing
+  log_interval: 10
+  wandb_log_interval: 10
+  save_checkpoint: true
+  save_dir: checkpoints
+  save_last_ckpt: true
+  ckpt_interval: 10
+
+  # Optional full-model init
+  full_ckpt_enabled: false
+  full_ckpt_path: ""
+  full_ckpt_strict: false
+
+model:
+  latent_dim: 256
+  time_embed_dim: 64
+  ntoken: 128
+
+  flow_weight: 0.001
+  fm_sigma: 0.0
+  dummy_noise_scale: 0.1
+
+  backbone_dropout: 0.15
+  flow_n_attn_layers: 2
+  flow_attn_dropout: 0.0
+  flow_use_adaln: true
+
+  detach_encoder_for_flow: true
+  use_decoupled_retro_flow: false
+
+  # Keep source encoder receptive field N+20 for stable dummy modeling
+  src_encoder_mask_mode: src
+  src_encoder_dummy_slots: 20
+  flow_train_mask_mode: nplus20
+  flow_train_dummy_slots: 20
+
+  # Decoder-loss behavior
+  pretrain_bond_tgt_mask_mode: target_valid
+  pretrain_bond_cc_weight: 1.0
+  pretrain_bond_cd_weight: 1.0
+  pretrain_bond_dd_weight: 1.0
+  pretrain_bond_dd_positive_weight: 1.0
+
+  pretrain_endpoint_mode: tf_delta
+  pretrain_endpoint_noise_scale: 1.0
+  pretrain_tf_eval_noise_seed: 1234
+  dummy_element_zero_weight: 1.0
+  decoupled_flow_loss_scope: window
+  decoupled_align_teacher_mode: full_target
+
+  bond_decoder_depth: 3
+  bond_decoder_ff_mult: 2
+
+  flow_sampling_cfg:
+    t_sampling: beta
+    beta_a: 0.5
+    beta_b: 0.5
+
+  decoder:
+    nfe: 3
+    ode_method: heun
+    delta_source: ode
+    input_mode: fuse
+
+flowb:
+  dummy_slots: 20                 # strict N+20 where N is Product length
+  eval_steps: 20                  # ODE steps used in evaluate_bidirectional for stage-3 SS
+  ode_method: rk4                 # torchdiffeq solver method
+  ode_rtol: 1.0e-5
+  ode_atol: 1.0e-5
+  annihilation_threshold: 0.05
+  # Stage-1 A/B: only unmask product non-LG dummy latent zeroing.
+  stage1_unmask_non_lg_dummy_latent: false
+  stage1_unmask_product_non_lg_dummy_only: true
+  # Optional Stage-1 degeneration path: reuse canonical pretrain_tf_step.
+  stage1_use_pretrain_tf: true
+  stage1_pretrain_tf_direction: retro   # bi | retro | forward
+  # Product-side virtual LG slots (before encoder attention):
+  # unmask LG slots in target encoder and inject PE + Gaussian seed.
+  product_lg_virtual_seed_enabled: true
+  product_lg_seed_pe_scale: 0.1
+  product_lg_seed_noise_scale: 0.1
+
+eval:
+  enabled: false
+  eval_interval: 10
+  batch_size: 128
+  max_batches: null
+  eval_subset_ratio: null
+
+  # Stage-2 is flow-only; skip heavy decode eval by default
+  skip_eval_during_stage2: true
+
+  blind_ode_default: true
+  zero_src_mask_start_default: false
+
+  decoder_eval_modes:
+    - {name: "tf_blind", delta_source: "tf", input_mode: "fuse", blind_ode: true, train_consistent: true}
+    - {name: "ode_blind", delta_source: "ode", input_mode: "fuse", blind_ode: true, train_consistent: true}
+
+data:
+  ntoken: 128
+  num_workers: 16
+  prefetch_factor: 8
+  pin_memory: true
+
+  load_delta_b: false
+  load_rxn_smiles_train: false
+  load_rxn_smiles_eval: true
+  overfit_subset_size: 128
+
+  # High-throughput H5 loading
+  h5_chunked_sampler: false
+  h5_chunk_size: 256
+  h5_local_mode: repack_uncompressed
+  h5_preload_mode: rank_ram
+  h5_rdcc_mb: 1024
+  h5_rdcc_nslots: 2000003
+
+  train_h5_path: data/uspto_50k/unirxnflow_50k_train.h5
+  eval_h5_path: data/uspto_50k/unirxnflow_50k_test.h5
+
+experiment:
+  wandb: false
+  project: uni_rxn
+  name: flowb_3stage
+  output_dir: experiments

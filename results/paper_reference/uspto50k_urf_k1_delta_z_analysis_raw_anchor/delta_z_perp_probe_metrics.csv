@@ -1,0 +1,7 @@
+task,direction,feature_name,status,reason,num_samples,num_classes,cv_folds,accuracy,balanced_accuracy,macro_f1
+reaction_class,forward,delta_z_perp,ok,,5007,10,5,0.8697823047733173,0.7174041180055213,0.7774412705012712
+bond_edit_count_bucket_1_2_3plus,forward,delta_z_perp,ok,,5002,3,5,0.9018392642942823,0.8518138692586127,0.8685177773616358
+final_correctness,forward,delta_z_perp,ok,,5007,2,5,0.8861593768723787,0.5335861485115216,0.535093555012276
+reaction_class,retro,delta_z_perp,ok,,5007,10,5,0.8815658078689834,0.7314629573148603,0.7880395161916518
+bond_edit_count_bucket_1_2_3plus,retro,delta_z_perp,ok,,5002,3,5,0.9374250299880048,0.8982687624000955,0.914819576378401
+final_correctness,retro,delta_z_perp,ok,,5007,2,5,0.677052127022169,0.6076877300133114,0.6095398070683724

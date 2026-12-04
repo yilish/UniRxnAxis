@@ -1,0 +1,1 @@
+train_urf.py --config configs/urf_joint_v1.yaml

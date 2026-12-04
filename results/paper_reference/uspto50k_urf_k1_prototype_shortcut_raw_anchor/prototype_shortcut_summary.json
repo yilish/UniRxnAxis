@@ -1,0 +1,8 @@
+{
+  "class_subspace_rank": 8,
+  "bond_subspace_rank": 16,
+  "class_best_variant": "class_subspace_projection",
+  "bond_best_variant": "bond_subspace_projection",
+  "predicted_class_version_ran": false,
+  "s0_source": "raw_anchor"
+}

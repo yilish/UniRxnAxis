@@ -1,0 +1,7 @@
+merged_endpoint_mode,Latent Nonresponsive / Off-Manifold,Latent Program / Parallel Failure,Latent Refinement / Residual Failure,Latent Dosage Failure,Latent Decoder Realization Failure,Latent Mixed / Ambiguous
+Endpoint Program Error,0.0,0.24839948783610755,0.0,0.15425531914893617,0.025,0.0
+Endpoint Refinement / Edge-Selection Error,0.19672131147540983,0.6440460947503202,0.7583187390542907,0.6595744680851063,0.7,1.0
+Endpoint Dosage Error,0.0,0.005121638924455826,0.0,0.16489361702127658,0.0,0.0
+Endpoint Nonresponsive / Collapse,0.8032786885245902,0.10243277848911651,0.23992994746059546,0.02127659574468085,0.016666666666666666,0.0
+Endpoint Decoder / Exact-Realization Error,0.0,0.0,0.0017513134851138354,0.0,0.25833333333333336,0.0
+Endpoint Mixed / Ambiguous,0.0,0.0,0.0,0.0,0.0,0.0

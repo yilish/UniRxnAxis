@@ -1,0 +1,31 @@
+# Environment for UniRxnAxis training and audits.
+#
+# These pins are the environment that produced the audit numbers in the paper
+# (conda env `flower` on the audit workstation, single RTX 3090, CUDA 12.1).
+# Verified with importlib.metadata on that machine.
+#
+# Caveat, see REPRODUCIBILITY.md: one audit step (opposite_endpoint_probe_audit)
+# was finally run in a different interpreter (python 3.11.4 / torch 2.10 /
+# numpy 2.4) after failures in this one. Everything else used the pins below.
+name: unirxnaxis
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.18
+  - pytorch=2.4.0
+  - pytorch-cuda=12.1
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - h5py=3.15.1
+  - scipy=1.15.3
+  - scikit-learn=1.7.2
+  - matplotlib=3.9.1
+  - pyyaml=6.0.3
+  - tqdm=4.67.3
+  - pip
+  - pip:
+      - rdkit==2024.3.3
+      # wandb is only needed for training runs, not for the audits.
+      - wandb

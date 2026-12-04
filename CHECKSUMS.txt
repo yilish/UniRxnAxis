@@ -1,0 +1,20 @@
+# SHA-256 of every input needed to reproduce the audits.
+# Verify with:  sha256sum -c CHECKSUMS.txt
+#
+# Model weights are release assets, not tracked in git. Download them into
+# checkpoints/ from the GitHub release before running the audits.
+# The preprocessed .h5 files can either be downloaded with the weights or
+# rebuilt from the .csv splits with reproduce/00_build_h5.sh.
+#
+# The first two hashes are the ones the paper's own audit logs pinned
+# (the joint checkpoint and the retro test split); they are quoted in
+# results/paper_reference/.../rebuttal_experiments_results.md.
+47c8800d85374ef0d6b6f02e7ad30872869b3f7f1eef313dbc7b27de7b91f392  checkpoints/flow_nerf_baseline_epoch_1809.pt
+e381e92bd62f6a6a27ff9198d763ffddb3e5a5659f89235799a1d04d523958b3  data/uspto_50k/unirxnflow_50k_test.h5
+f0b09cbca2a89d24b5aab71e86bb5353a9ddcfd6e29c690849fa010c7253ea0d  checkpoints/flow_nerf_baseline_epoch_179.pt
+926b574ad995ab8f5ac9c0a1b3a7be941fea91f8c0125b7b4e404317a3c914fe  checkpoints/flow_nerf_baseline_epoch_1539.pt
+eece9722d2d0d44578d9f3d3b3a472cfa66c2952a71597f453d4c93129d56b8a  data/uspto_50k/unirxnflow_50k_train.h5
+16af79df12cf2bd8b869883333394207ba6f5855ab346cb076a90244532f2d76  data/uspto_50k/unirxnflow_50k_val.h5
+4371a0588ce557b867927aa59671b9a163dafac43fdeec8879a287b452b1c860  data/uspto_50k/uspto50k_test.csv
+5b711f75f343a56befc83d0bb02d76e25f599623b1605fd325974669ef4a574f  data/uspto_50k/uspto50k_train.csv
+7f6ffb9fbcc4b4cc1c5778328fcf9878aefb7a3e650e4a3718322870db6bd638  data/uspto_50k/uspto50k_val.csv

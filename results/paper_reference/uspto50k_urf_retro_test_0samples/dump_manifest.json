@@ -1,0 +1,16 @@
+{
+  "run_dir": "analysis/readout/outputs/20260506_062832_paper_rerun/uspto50k_urf_retro_test_0samples",
+  "dump_path": "analysis/readout/outputs/20260506_062832_paper_rerun/uspto50k_urf_retro_test_0samples/hidden_dump.pt",
+  "num_records": 5007,
+  "hidden_states_shape": [
+    5007,
+    2,
+    128,
+    256
+  ],
+  "pooled_hidden_shape": [
+    5007,
+    2,
+    256
+  ]
+}

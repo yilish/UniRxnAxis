@@ -1,0 +1,9 @@
+analysis_name,label_type,method,mean_selective_drop,median_selective_drop,mean_drop_on_target,mean_drop_on_others,num_targets
+retro_bond_edit_selective,bond_edit_count_bucket,learned,0.0,0.0,0.0,0.0,3
+retro_bond_edit_selective,bond_edit_count_bucket,pca,-0.0055034444241443365,-0.11641265116773492,0.1257808641262416,0.13128430855038595,3
+retro_bond_edit_selective,bond_edit_count_bucket,random,-0.0009698120860820817,-0.0008303349017436679,-0.0006184291898577721,0.0003513828962243097,3
+retro_bond_edit_selective,bond_edit_count_bucket,shuffled,0.0,0.0,0.0,0.0,3
+retro_class_selective,reaction_class,learned,0.0,0.0,0.0,0.0,10
+retro_class_selective,reaction_class,pca,0.13626396222693757,0.06293022140815246,0.24830827603669556,0.11204431380975803,10
+retro_class_selective,reaction_class,random,-0.00011583781874692222,-0.00020247013565499739,0.00011040378234750126,0.0002262416010944235,10
+retro_class_selective,reaction_class,shuffled,0.0,0.0,0.0,0.0,10

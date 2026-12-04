@@ -1,0 +1,7 @@
+status,num_train_samples,num_test_samples,num_classes,accuracy,macro_f1,scenario,object_name,task
+ok,40008,5007,10,0.1268224485719992,0.073047433081322,unified_direct,delta_z_perp,reaction_class
+ok,39922,5002,3,0.2524990003998401,0.2785265701854129,unified_direct,delta_z_perp,bond_edit_count_bucket_1_2_3plus
+ok,40008,5007,10,0.2516476932294787,0.06727129460899729,split_direct,delta_z_perp,reaction_class
+ok,39922,5002,3,0.6219512195121951,0.28013147072658695,split_direct,delta_z_perp,bond_edit_count_bucket_1_2_3plus
+ok,40008,5007,10,0.4000399440782904,0.25528007483854753,split_aligned,delta_z_perp,reaction_class
+ok,39922,5002,3,0.624750099960016,0.5463505557197532,split_aligned,delta_z_perp,bond_edit_count_bucket_1_2_3plus

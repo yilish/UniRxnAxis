@@ -1,0 +1,4 @@
+model_family,checkpoint_kind,status,reason
+joint_bidirectional,bidirectional_joint,skipped,node embeddings for all compared checkpoints/roles are not cached; pooled object tensors only contain S0/z_target vectors
+forward_only,single_direction_forward_trained,skipped,node embeddings for all compared checkpoints/roles are not cached; pooled object tensors only contain S0/z_target vectors
+retro_only,single_direction_retro_trained,skipped,node embeddings for all compared checkpoints/roles are not cached; pooled object tensors only contain S0/z_target vectors

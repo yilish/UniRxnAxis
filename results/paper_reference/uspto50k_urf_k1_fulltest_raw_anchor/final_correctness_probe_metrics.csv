@@ -1,0 +1,5 @@
+direction,task,status,step,cv_folds,num_samples,num_classes,class_names,accuracy,balanced_accuracy,macro_f1
+forward,final_correctness,ok,0,5,5007,2,"['0', '1']",0.8753744757339724,0.5645618063528511,0.9322033898305084
+forward,final_correctness,ok,1,5,5007,2,"['0', '1']",0.8825644098262433,0.5278427211263033,0.9371122994652407
+retro,final_correctness,ok,0,5,5007,2,"['0', '1']",0.6632714200119832,0.5946047033643933,0.7611221309152735
+retro,final_correctness,ok,1,5,5007,2,"['0', '1']",0.664869183143599,0.5748790227859996,0.7732432432432432

@@ -1,0 +1,10 @@
+object_name,object_label,label_col,label_name,num_samples,num_classes,feature_dim,probe,accuracy,balanced_accuracy,macro_f1,weighted_f1
+delta_z,Delta z,reaction_class,reaction class,5007,10,256,5fold_logreg_full_dim,0.8382264829239066,0.7698356006912478,0.7499795809502335,0.8412055241631692
+delta_z,Delta z,bond_edit_count_bucket,bond-edit bucket,5007,4,256,5fold_logreg_full_dim,0.9237068104653485,0.6812434818239815,0.6697468409014679,0.9250572431063522
+delta_z,Delta z,final_correctness,correctness,5007,2,256,5fold_logreg_full_dim,0.9892150988615938,0.8216531117066133,0.7518192833015127,0.9903785662035259
+delta_z_parallel,Delta z parallel,reaction_class,reaction class,5007,10,256,5fold_logreg_full_dim,0.8949470740962653,0.8390754882428484,0.8198525556594184,0.8965831411208786
+delta_z_parallel,Delta z parallel,bond_edit_count_bucket,bond-edit bucket,5007,4,256,5fold_logreg_full_dim,0.9496704613541043,0.8533900117994888,0.7468540964331812,0.9516755201311441
+delta_z_parallel,Delta z parallel,final_correctness,correctness,5007,2,256,5fold_logreg_full_dim,0.9832234871180348,0.7840498097933024,0.6823161520333555,0.986187483031038
+delta_z_perp,Delta z perp,reaction_class,reaction class,5007,10,256,5fold_logreg_full_dim,0.8831635710005992,0.8208646243231443,0.8162355012445947,0.8842631681051639
+delta_z_perp,Delta z perp,bond_edit_count_bucket,bond-edit bucket,5007,4,256,5fold_logreg_full_dim,0.9362891951268224,0.6892294242161018,0.6848407906958313,0.9370718528586482
+delta_z_perp,Delta z perp,final_correctness,correctness,5007,2,256,5fold_logreg_full_dim,0.9870181745556221,0.7859635890036167,0.7141081444326831,0.98863599771048

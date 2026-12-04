@@ -1,0 +1,7 @@
+merged_endpoint_mode,Latent Nonresponsive / Off-Manifold,Latent Program / Parallel Failure,Latent Refinement / Residual Failure,Latent Dosage Failure,Latent Decoder Realization Failure,Latent Mixed / Ambiguous
+Endpoint Program Error,0,194,0,29,3,0
+Endpoint Refinement / Edge-Selection Error,12,503,433,124,84,61
+Endpoint Dosage Error,0,4,0,31,0,0
+Endpoint Nonresponsive / Collapse,49,80,137,4,2,0
+Endpoint Decoder / Exact-Realization Error,0,0,1,0,31,0
+Endpoint Mixed / Ambiguous,0,0,0,0,0,0

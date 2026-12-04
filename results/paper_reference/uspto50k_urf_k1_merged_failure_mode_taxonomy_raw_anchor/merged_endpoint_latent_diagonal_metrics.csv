@@ -1,0 +1,6 @@
+merged_endpoint_mode,conceptual_latent_counterpart,diagonal_count,diagonal_row_fraction,diagonal_rank,top_latent_modes
+Endpoint Program Error,Latent Program / Parallel Failure,194,0.8584070796460177,1,Latent Program / Parallel Failure:194; Latent Dosage Failure:29; Latent Decoder Realization Failure:3
+Endpoint Refinement / Edge-Selection Error,Latent Refinement / Residual Failure,433,0.35579293344289237,2,Latent Program / Parallel Failure:503; Latent Refinement / Residual Failure:433; Latent Dosage Failure:124
+Endpoint Dosage Error,Latent Dosage Failure,31,0.8857142857142857,1,Latent Dosage Failure:31; Latent Program / Parallel Failure:4
+Endpoint Nonresponsive / Collapse,Latent Nonresponsive / Off-Manifold,49,0.1801470588235294,3,Latent Refinement / Residual Failure:137; Latent Program / Parallel Failure:80; Latent Nonresponsive / Off-Manifold:49
+Endpoint Decoder / Exact-Realization Error,Latent Decoder Realization Failure,31,0.96875,1,Latent Decoder Realization Failure:31; Latent Refinement / Residual Failure:1

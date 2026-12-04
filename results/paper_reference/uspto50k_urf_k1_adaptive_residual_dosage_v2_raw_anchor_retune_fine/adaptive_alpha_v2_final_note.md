@@ -1,0 +1,10 @@
+# Adaptive Residual Dosage v2 Final Note
+
+1. Richer internal signals improve modestly in conservative deployable rules: best rule `rule_s-0.001_c1_q0.4_p10_e2_m-0.2` reaches official `0.6529` vs fixed alpha=1 `0.6441`, with `46` rescues and `2` breaks. The test OOF supervised result is diagnostic only; best weighted-net OOF selector `oof_gb_direction_t0.55_bp2` gets official `0.6533`, `50` rescues, `4` breaks.
+2. Of the `247` oracle-rescuable cases, the best conservative deployable rule recovers `46` without many breaks; the best OOF diagnostic GT-free classifier recovers `50`. Diagnostic GT-proxy selector `diagnostic_gt_proxy_edit_center` reaches `246` rescues, showing remaining headroom if internal direction/dose estimates improved.
+3. Useful signals in tree diagnostics include: `invalid_penalty, reconstruction_score, predicted_edge_margin, valence_penalty, abs_edit_count_jump_vs_alpha1, edit_count_jump_vs_alpha1, mean_predicted_edit_strength, candidate_stability`. In rule selectors, reconstruction-score delta, predicted margin, candidate stability/consensus, validity, residual norm/ratio, and program-atypicality stay gates are the main controls.
+4. Alpha-correctable failure modes remain overshoot and under-refinement. Residual misdirection, program-level failure, nonresponsive, and center-mislocalization are better treated as stay/high-risk groups unless stronger evidence appears.
+5. This supports alpha tuning as weak correction rather than strong steering: scalar dose can rescue some over/under-dosed endpoints, but it does not reliably change the residual direction or repair a wrong program.
+6. Remaining unsolved: deployable detection of the 247 oracle-rescuable cases is still weak, supervised results use test out-of-fold CV rather than a clean validation split, and GT-derived diagnostic selectors cannot be used as methods. Main mechanistic claims should remain based on fixed alpha=1.
+
+Caveat: deployable selectors here use no GT exact match, edit F1, center F1, GT edge overlap, oracle alpha, or true failure labels. OOF supervised results are diagnostic because the labels come from the RETRO test alpha sweep.

@@ -1,0 +1,13 @@
+metric_name,object_denominator,aggregation,source_tensor_or_file,caveat
+Official accuracy,Test samples,Mean of per-sample top-1 exact-match correctness,decoded SMILES / official USPTO-50K eval,Deterministic top-1 decode; not beam.
+Edit F1,Edited atom pairs / bond edits per sample,Sample-level F1 then dataset mean,trusted H5 source-target bond tensors,"Tensor edit proxy, not SMILES-derived chemistry judgment."
+Formed F1,Formed bonds per sample,Sample-level F1 then dataset mean,trusted H5 source-target bond tensors,Empty-set convention follows local `_prf` implementation.
+Broken F1,Broken bonds per sample,Sample-level F1 then dataset mean,trusted H5 source-target bond tensors,Changed-order edits are tracked separately in pair sets.
+Center F1,Atoms incident to formed/broken/changed-order bonds,Sample-level F1 then dataset mean,trusted H5 bond tensors,Reaction-center proxy from mapped tensor edits.
+Center mass ratio,Active atoms in each sample,"Residual token-norm mass on center atoms / total active residual mass, then mean",node audit residual norms,Model-side localization proxy.
+Boundary crossing,GT edit/formed decoder-facing edges,Crossing numerator / denominator; edge rows aggregate to sample when bootstrapped,reconstruction contribution edge tables,Boundary is official rounded/clamped bond-order decode threshold.
+Competing-edge suppression,High-score non-GT candidate edges,Suppression fraction or score decrease over selected non-GT candidates,reconstruction audit edge tables,"Candidate definition is audit proxy, not human label."
+Target-error reduction / TER,Decoder-facing bond edges,Reduction in continuous |score - target bond| from one state to next,reconstruction contribution tables,"Continuous decoder score, not calibrated probability."
+dBond/dz directional derivative,Selected GT edit/formed/competing edges,Local gradient directional derivative of continuous bond score wrt decoder-facing latent state,decoder gradient audit,Local model sensitivity; not wet-lab causality.
+Program atypicality,Samples or class/bucket groups,Distance of Delta z_parallel to train-set family/class+bucket centroid,family program centroid audit,Larger means less typical learned program displacement.
+Failure modes,Wrong samples,Proxy endpoint/latent taxonomy counts and row fractions,merged failure taxonomy,"Automatic diagnostic labels, not human chemistry labels."
